@@ -1,0 +1,44 @@
+pesquisa:
+  titulo: "Previsão da precipitação diária em Palmas-TO com redes neurais artificiais"
+  disciplina: "Inteligência Artificial"
+  curso: "Tecnologia em Análise e Desenvolvimento de Sistemas"
+  instituicao: "Faculdade Serra do Carmo (FASEC)"
+  cidade: "Palmas-TO"
+  alunos:
+    - "Paulo Henrique"
+    - "Gabriel Schmitt"
+
+estacao:
+  codigo: "A009"
+  nome: "PALMAS"
+  uf: "TO"
+
+fonte:
+  instituicao: "Instituto Nacional de Meteorologia (INMET)"
+  pagina: "https://portal.inmet.gov.br/dadoshistoricos"
+  url_zip: "https://portal.inmet.gov.br/uploads/dadoshistoricos/{ano}.zip"
+  ano_inicial: 2005
+  ano_final: 2024
+
+periodo:
+  inicio: "2016-02-01"
+  fim: "2019-11-30"
+  horas_minimas_no_dia: 20
+  treino_fim: "2018-06-30"
+  validacao_fim: "2019-02-28"
+
+auditoria:
+  limite_ausencia_mes: 0.05
+  variaveis_essenciais:
+    - precipitacao
+    - temperatura
+    - umidade
+    - pressao
+    - vento
+
+diretorios:
+  bruto: "dados/cru"
+  processado: "dados/processados"
+  tabelas: "resultados/tabelas"
+  figuras: "resultados/imagens"
+  metricas: "resultados/metricas"

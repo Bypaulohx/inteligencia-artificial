@@ -1,0 +1,15 @@
+{
+  "dias_no_periodo": 1399,
+  "dias_descartados_por_cobertura": 0,
+  "horas_minimas_no_dia": 20,
+  "inicio": "2016-02-01",
+  "fim": "2019-11-30",
+  "dias_uteis": 1399,
+  "janela": 14,
+  "exemplos": 1385,
+  "treino": 867,
+  "validacao": 243,
+  "teste": 275,
+  "teste_inicio": "2019-03-01",
+  "teste_fim": "2019-11-30"
+}

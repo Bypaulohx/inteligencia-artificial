@@ -1,0 +1,154 @@
+{
+  "geral": [
+    {
+      "mse": 102.33279999999999,
+      "rmse": 10.11596757606508,
+      "mae": 4.208,
+      "mape_dias_com_pelo_menos_1mm": 2.380466927734083,
+      "habilidade_persistencia": 0.0,
+      "habilidade_climatologia": -0.4151451624648157,
+      "modelo": "persistencia"
+    },
+    {
+      "mse": 51.0990557662648,
+      "rmse": 7.148360355092963,
+      "mae": 3.279956989247312,
+      "mape_dias_com_pelo_menos_1mm": 1.0310638401534071,
+      "habilidade_persistencia": 0.2933587122198408,
+      "habilidade_climatologia": 0.0,
+      "modelo": "climatologia_mensal"
+    },
+    {
+      "mse": 53.440422053573805,
+      "rmse": 7.310295620121925,
+      "mae": 3.878418907575413,
+      "mape_dias_com_pelo_menos_1mm": 1.32823114462086,
+      "habilidade_persistencia": 0.2773508253013309,
+      "habilidade_climatologia": -0.022653483734013102,
+      "modelo": "regressao_linear",
+      "janela": 7,
+      "rmse_validacao": 12.027846821766202
+    },
+    {
+      "mse": 54.12672774104064,
+      "rmse": 7.357086905905125,
+      "mae": 3.8923025390514536,
+      "mape_dias_com_pelo_menos_1mm": 1.1625874949232635,
+      "habilidade_persistencia": 0.27272533738518634,
+      "habilidade_climatologia": -0.029199220582584617,
+      "modelo": "mlp",
+      "janela": 7,
+      "camadas": [
+        64,
+        32
+      ],
+      "epocas": 53,
+      "rmse_validacao": 11.931405361548372
+    },
+    {
+      "mse": 55.782121901864784,
+      "rmse": 7.468742993426992,
+      "mae": 3.0770797870267517,
+      "mape_dias_com_pelo_menos_1mm": 0.721233841028248,
+      "habilidade_persistencia": 0.26168772910082894,
+      "habilidade_climatologia": -0.04481903855137448,
+      "modelo": "lstm",
+      "janela": 14,
+      "unidades": 32,
+      "epocas": 40,
+      "rmse_validacao": 12.906363487243652
+    }
+  ],
+  "por_recorte": [
+    {
+      "mse": 16.24862745098039,
+      "rmse": 4.030958626800874,
+      "mae": 1.0183006535947712,
+      "mape_dias_com_pelo_menos_1mm": 1.7293605181536218,
+      "modelo": "persistencia",
+      "recorte": "maio_a_setembro",
+      "dias": 153
+    },
+    {
+      "mse": 210.29081967213116,
+      "rmse": 14.501407506588151,
+      "mae": 8.208196721311475,
+      "mape_dias_com_pelo_menos_1mm": 2.4797882444497468,
+      "modelo": "persistencia",
+      "recorte": "marco_abril_outubro_novembro",
+      "dias": 122
+    },
+    {
+      "mse": 9.87084719781979,
+      "rmse": 3.141790444606354,
+      "mae": 0.9150814065172067,
+      "mape_dias_com_pelo_menos_1mm": 0.9226174370545139,
+      "modelo": "climatologia_mensal",
+      "recorte": "maio_a_setembro",
+      "dias": 153
+    },
+    {
+      "mse": 102.80328454472455,
+      "rmse": 10.139195458453523,
+      "mae": 6.245743580703919,
+      "mape_dias_com_pelo_menos_1mm": 1.0476065118125604,
+      "modelo": "climatologia_mensal",
+      "recorte": "marco_abril_outubro_novembro",
+      "dias": 122
+    },
+    {
+      "mse": 9.263224923404263,
+      "rmse": 3.043554652606761,
+      "mae": 1.3032092666699029,
+      "mape_dias_com_pelo_menos_1mm": 1.009954520967898,
+      "modelo": "regressao_linear",
+      "recorte": "maio_a_setembro",
+      "dias": 153
+    },
+    {
+      "mse": 108.84297255288482,
+      "rmse": 10.432783547686821,
+      "mae": 7.107985096579864,
+      "mape_dias_com_pelo_menos_1mm": 1.3767818160255492,
+      "modelo": "regressao_linear",
+      "recorte": "marco_abril_outubro_novembro",
+      "dias": 122
+    },
+    {
+      "mse": 9.592640999724203,
+      "rmse": 3.0971988957321104,
+      "mae": 1.2492242316737994,
+      "mape_dias_com_pelo_menos_1mm": 0.8346662776633668,
+      "modelo": "mlp",
+      "recorte": "maio_a_setembro",
+      "dias": 153
+    },
+    {
+      "mse": 109.97685291662602,
+      "rmse": 10.486984929741533,
+      "mae": 7.20698271141851,
+      "mape_dias_com_pelo_menos_1mm": 1.2126093755222311,
+      "modelo": "mlp",
+      "recorte": "marco_abril_outubro_novembro",
+      "dias": 122
+    },
+    {
+      "mse": 8.603582878058898,
+      "rmse": 2.933186471750287,
+      "mae": 0.9387433432870442,
+      "mape_dias_com_pelo_menos_1mm": 0.727616824650465,
+      "modelo": "lstm",
+      "recorte": "maio_a_setembro",
+      "dias": 153
+    },
+    {
+      "mse": 114.94865034975248,
+      "rmse": 10.721410837653433,
+      "mae": 5.75876401565114,
+      "mape_dias_com_pelo_menos_1mm": 0.7202601655604521,
+      "modelo": "lstm",
+      "recorte": "marco_abril_outubro_novembro",
+      "dias": 122
+    }
+  ]
+}
