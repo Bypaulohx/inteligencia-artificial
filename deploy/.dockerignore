@@ -1,0 +1,10 @@
+app/.git
+app/.gitignore
+app/**/__pycache__
+app/**/*.pyc
+app/.pytest_cache
+app/web/frontend/node_modules
+app/web/frontend/dist
+app/web/runtime/estado_tempo_real.json
+app/web/runtime/backup_pre_treino_*
+*.log
