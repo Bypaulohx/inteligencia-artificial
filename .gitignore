@@ -1,0 +1,25 @@
+# .gitignore (aditivo — preserva integralmente os arquivos ja publicados)
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+.env
+.env.*
+*.env
+
+# Frontend: dependencias e build sao gerados localmente
+web/frontend/node_modules/
+web/frontend/dist/
+
+# Runtime: gerado localmente e ignorado por padrao.
+# Excecoes abaixo = artefatos NECESSARIOS para outra pessoa executar o sistema
+# sem precisar retreinar (modelos, metricas, previsoes e figuras do teste).
+web/runtime/*
+!web/runtime/modelos/
+!web/runtime/figuras/
+!web/runtime/metricas.json
+!web/runtime/previsoes_teste.json
+# Nunca publicar: backups, cache de tempo real e estado local
+web/runtime/backup_pre_treino_*/
+web/runtime/estado_tempo_real.json

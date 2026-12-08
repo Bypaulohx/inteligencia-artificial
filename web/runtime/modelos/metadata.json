@@ -1,0 +1,42 @@
+{
+  "criado_em": "2026-12-08T03:01:27",
+  "melhor_modelo": "climatologia_mensal",
+  "modelos": {
+    "regressao_linear": {
+      "janela": 7
+    },
+    "dense": {
+      "janela": 7,
+      "camadas": [
+        16
+      ]
+    },
+    "mlp": {
+      "janela": 7,
+      "camadas": [
+        64,
+        32
+      ]
+    },
+    "lstm": {
+      "janela": 14,
+      "unidades": 32
+    }
+  },
+  "media_treino": [
+    3.7084527928818685,
+    27.731737897631312,
+    62.237564953518245,
+    979.0043270952997,
+    1.4826609778608837
+  ],
+  "desvio_treino": [
+    10.420315661060895,
+    2.1000651283989424,
+    18.285214974334085,
+    1.7931328526389267,
+    0.9263386915360633
+  ],
+  "n_features": 5,
+  "n_entradas_lstm": 7
+}

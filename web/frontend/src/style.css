@@ -1,0 +1,43 @@
+/* web/frontend/src/style.css */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { color-scheme: dark; }
+html, body, #app { min-height: 100%; }
+body {
+  @apply bg-slate-950 text-slate-100 antialiased;
+  background-image: radial-gradient(1200px 600px at 15% -10%, rgba(2,132,199,0.18), transparent),
+                    radial-gradient(900px 500px at 100% 0%, rgba(56,189,248,0.10), transparent);
+  background-attachment: fixed;
+}
+
+@layer components {
+  .cartao {
+    @apply rounded-2xl border border-slate-800/80 bg-slate-900/70 p-5 shadow-cartao backdrop-blur;
+  }
+  .cartao-titulo {
+    @apply text-sm font-semibold uppercase tracking-wide text-slate-400;
+  }
+  .rotulo {
+    @apply text-xs font-medium uppercase tracking-wider text-slate-500;
+  }
+  .botao {
+    @apply inline-flex items-center justify-center gap-2 rounded-xl bg-sky-500 px-4 py-2 text-sm font-semibold text-slate-950 transition hover:bg-sky-400 focus:outline-none focus:ring-2 focus:ring-sky-400 disabled:cursor-not-allowed disabled:opacity-50;
+  }
+  .botao-suave {
+    @apply inline-flex items-center justify-center gap-2 rounded-xl border border-slate-700 bg-slate-800/60 px-4 py-2 text-sm font-medium text-slate-200 transition hover:bg-slate-700 focus:outline-none focus:ring-2 focus:ring-sky-500 disabled:opacity-50;
+  }
+  .campo {
+    @apply rounded-xl border border-slate-700 bg-slate-900 px-3 py-2 text-sm text-slate-100 focus:border-sky-500 focus:outline-none focus:ring-1 focus:ring-sky-500;
+  }
+  .tabela { @apply w-full text-left text-sm; }
+  .tabela thead th { @apply border-b border-slate-800 px-3 py-2 text-xs font-semibold uppercase tracking-wide text-slate-400; }
+  .tabela tbody td { @apply border-b border-slate-800/60 px-3 py-2 text-slate-300; }
+  .tabela tbody tr:hover { @apply bg-slate-800/40; }
+  .selo { @apply inline-flex items-center gap-1 rounded-full px-2.5 py-1 text-xs font-semibold; }
+}
+
+::-webkit-scrollbar { width: 9px; height: 9px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { @apply rounded-full bg-slate-700; }
